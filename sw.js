@@ -1,10 +1,10 @@
-const SW_VERSION = "bb4a211 2026-12-10 12:10Z";
+const SW_VERSION = "bb4a211+ 2026-12-10 15:03Z";
 const PRECACHE = [
-  "assets/main-DVK7Rf0y.js",
-  "assets/main-aZc9CCU-.css",
-  "assets/relayClient-D2hFuI3c.js",
-  "assets/view-m6ZcacPm.css",
-  "assets/view-wL3AcdS3.js",
+  "assets/main-BA2MIDUx.js",
+  "assets/main-CzoBF0EP.css",
+  "assets/relayClient-C3hT2fxx.js",
+  "assets/view-B4zziG7J.js",
+  "assets/view-D547_hrq.css",
   "icon-180.png",
   "icon-192.png",
   "icon-512.png",
