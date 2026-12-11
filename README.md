@@ -86,3 +86,8 @@ The `.wbpage` file is an ordinary zip archive.
 ## Feedback
 
 Tell the person who gave you the link. Include what you did, what you expected, what happened, and the version line from *Menu* → *Diagnostics*.
+
+
+## License
+
+MIT. Source code: [github.com/AndreyLebedenko/portulano-app](https://github.com/AndreyLebedenko/portulano-app).
